@@ -6,10 +6,9 @@ xgboost
 plotly
 matplotlib
 seaborn
-sqlite3
 joblib
 easyocr
-opencv-python
+opencv-python-headless
 langchain
 google-generativeai
 streamlit-option-menu
