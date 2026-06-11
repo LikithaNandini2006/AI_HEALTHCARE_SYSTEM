@@ -1,5 +1,7 @@
 # 🏥 AI-Powered Healthcare Prediction & Resource Management System
 
+DEMO LINK: https://ai-healthcare-system-2.onrender.com
+
 ## 📌 Project Overview
 
 The **AI-Powered Healthcare Prediction & Resource Management System** is an intelligent healthcare platform developed using **Streamlit, Machine Learning, SQLite, OCR, and Generative AI**. The system helps hospitals improve patient care, predict disease risks, optimize hospital resources, and support healthcare professionals in making informed decisions.
