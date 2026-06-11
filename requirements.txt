@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+plotly
+matplotlib
+seaborn
+sqlite3
+joblib
+easyocr
+opencv-python
+langchain
+google-generativeai
+streamlit-option-menu
+twilio

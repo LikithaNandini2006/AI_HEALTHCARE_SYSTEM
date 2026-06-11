@@ -1,0 +1,7 @@
+symptom,possible_condition,urgency,recommendation
+chest pain,Cardiac event,High,Immediate ECG and emergency cardiac review
+shortness of breath,Respiratory distress,High,Check oxygen saturation and consult pulmonology
+high fever,Infection,Medium,"CBC test, fluids, and physician review"
+frequent urination,Diabetes risk,Medium,Check fasting glucose and HbA1c
+severe headache,Neurological concern,Medium,Monitor BP and consider neuro evaluation
+cough,Respiratory infection,Low,"Hydration, rest, and review if symptoms persist"

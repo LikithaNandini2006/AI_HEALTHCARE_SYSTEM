@@ -1,0 +1,6 @@
+doctor_id,name,specialty,shift,availability,rating
+D-201,Dr. Priya Sharma,Cardiology,Morning,Available,4.8
+D-202,Dr. Arjun Rao,Endocrinology,Evening,Available,4.7
+D-203,Dr. Kavya Nair,Emergency,Night,Busy,4.9
+D-204,Dr. Sameer Ali,General Medicine,Morning,Available,4.6
+D-205,Dr. Neha Gupta,Pulmonology,Evening,Available,4.8

@@ -1,0 +1,8 @@
+resource,total,available,critical_level
+ICU Beds,24,5,6
+General Beds,120,38,25
+Ventilators,18,4,5
+Oxygen Cylinders,90,22,18
+Ambulances,12,3,3
+Nurses On Duty,64,51,45
+Doctors On Duty,28,19,18

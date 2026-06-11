@@ -1,0 +1,6 @@
+patient_id,name,age,gender,condition,risk,last_visit,status
+P-1001,Aarav Kumar,58,Male,Diabetes,High,2026-06-09,Admitted
+P-1002,Meera Reddy,42,Female,Hypertension,Medium,2026-06-10,Observation
+P-1003,John Mathew,67,Male,Cardiac Care,High,2026-06-08,ICU
+P-1004,Sana Khan,31,Female,Asthma,Low,2026-06-06,Discharged
+P-1005,Ravi Teja,49,Male,Post Surgery,Medium,2026-06-07,Admitted

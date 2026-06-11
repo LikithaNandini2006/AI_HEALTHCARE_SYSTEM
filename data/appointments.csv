@@ -1,0 +1,5 @@
+appointment_id,patient,doctor,date,time,type,status
+A-301,Meera Reddy,Dr. Priya Sharma,2026-06-10,10:30,Consultation,Confirmed
+A-302,Ravi Teja,Dr. Sameer Ali,2026-06-10,12:00,Follow-up,Confirmed
+A-303,Sana Khan,Dr. Neha Gupta,2026-06-11,09:45,Respiratory Review,Pending
+A-304,Aarav Kumar,Dr. Arjun Rao,2026-06-11,16:15,Diabetes Review,Confirmed
